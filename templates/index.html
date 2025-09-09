@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bias Buster</title>
+</head>
+<body>
+    <h2>Enter News Article URL</h2>
+<form method="POST">
+    <input type="text" name="url" placeholder="Paste article URL here" size="60"><br><br>
+
+    <h2>Or Paste Text Directly</h2>
+    <textarea name="manual_text" rows="10" cols="60" placeholder="Paste article text here"></textarea><br><br>
+
+    <button type="submit">Analyze</button>
+</form>
+
+{% if extracted_text %}
+    <h3>Extracted Text:</h3>
+    <p>{{ extracted_text }}</p>
+{% endif %}
+
+</body>
+</html>
